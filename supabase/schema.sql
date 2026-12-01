@@ -209,7 +209,7 @@ create table if not exists public.story_likes (
   primary key (story_id, user_id)
 );
 
--- Instagram-style Notes: one live note per person. A new note replaces the
+-- Notes: one live note per person. A new note replaces the
 -- old one (client upserts on user_id), which is why user_id is the primary
 -- key rather than a uuid with multiple rows per user.
 create table if not exists public.notes (

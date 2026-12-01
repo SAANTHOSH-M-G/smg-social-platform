@@ -17,7 +17,7 @@ export async function getNotesFeed(viewerId: string): Promise<Note[]> {
   if (error) throw error
 
   const notes = (data ?? []) as unknown as Note[]
-  // Own note first, like Instagram's "Your note" slot.
+  // Own note first, in a "Your note" slot.
   notes.sort((a, b) => (a.user_id === viewerId ? -1 : b.user_id === viewerId ? 1 : 0))
   return notes
 }

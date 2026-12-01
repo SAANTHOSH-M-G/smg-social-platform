@@ -1,8 +1,6 @@
 # SMG
 
-A full-stack, Instagram-style social media platform — original **SMG** branding, built with React, Vite, TypeScript, Tailwind CSS and Supabase (Postgres, Auth, Storage, Realtime).
-
-Not affiliated with or endorsed by Instagram/Meta. No Instagram source code, trademarks, or copyrighted assets are used anywhere in this project.
+A full-stack social media platform with original **SMG** branding, built with React, Vite, TypeScript, Tailwind CSS and Supabase (Postgres, Auth, Storage, Realtime).
 
 ## What's included
 
@@ -65,7 +63,7 @@ SUPABASE_SERVICE_ROLE_KEY=your-service-role-key \
 npm run seed
 ```
 
-All demo accounts share the password `SmgDemo!2026` (emails printed at the end of the script, e.g. `aria_codes@smg-demo.app`). Demo media comes from stable public placeholder services (picsum.photos, ui-avatars.com) — no copyrighted or Instagram assets are referenced.
+All demo accounts share the password `SmgDemo!2026` (emails printed at the end of the script, e.g. `aria_codes@smg-demo.app`). Demo media comes from stable public placeholder services (picsum.photos, ui-avatars.com) — no copyrighted assets are referenced.
 
 ## 5. Build for production
 

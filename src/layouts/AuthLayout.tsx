@@ -9,7 +9,7 @@ export function AuthLayout() {
       </div>
       <Outlet />
       <p className="mt-4 max-w-xs text-center text-xs text-ink-400">
-        SMG is an original social platform. Not affiliated with or endorsed by Instagram or Meta.
+        SMG is an original social platform.
       </p>
     </div>
   )

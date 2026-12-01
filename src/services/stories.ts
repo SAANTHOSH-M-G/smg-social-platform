@@ -125,8 +125,8 @@ export async function toggleStoryLike(storyId: string, userId: string, currently
 }
 
 /**
- * "Replying" to a story is, deliberately, a private DM — exactly how
- * Instagram's own story replies work — rather than a public comment thread.
+ * "Replying" to a story is, deliberately, a private DM rather than a
+ * public comment thread.
  * Reuses the existing conversations/messages tables instead of adding a
  * parallel comment system for stories.
  */

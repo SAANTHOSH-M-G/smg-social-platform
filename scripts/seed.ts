@@ -13,8 +13,8 @@
  *   npm run seed
  *
  * Demo media comes from stable public placeholder services (picsum.photos
- * for photos/video posters, ui-avatars.com for avatars) — no Instagram or
- * other copyrighted assets are used or referenced.
+ * for photos/video posters, ui-avatars.com for avatars) — no copyrighted
+ * assets are used or referenced.
  */
 import { createClient } from '@supabase/supabase-js'
 

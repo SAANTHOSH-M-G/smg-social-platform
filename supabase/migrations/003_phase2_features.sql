@@ -35,8 +35,8 @@ alter table public.posts add column if not exists audio_url text;
 -- -----------------------------------------------------------------------------
 -- 2. Story interactions: likes (persisted, counted) + story-aware notifications.
 --    "Reply to a story" deliberately reuses the existing conversations/
---    messages tables (exactly how Instagram's own story replies work — they
---    are private DMs, not a public comment thread) rather than introducing a
+--    messages tables (story replies are private DMs, not a public comment
+--    thread) rather than introducing a
 --    parallel comment system, per the "reuse existing tables" instruction.
 -- -----------------------------------------------------------------------------
 alter table public.stories add column if not exists like_count integer not null default 0;
@@ -94,7 +94,7 @@ drop policy if exists "story_likes_delete" on public.story_likes;
 create policy "story_likes_delete" on public.story_likes for delete using (auth.uid() = user_id);
 
 -- -----------------------------------------------------------------------------
--- 3. Notes (Instagram-style, one live note per person — posting a new one
+-- 3. Notes (one live note per person — posting a new one
 --    replaces the old one via upsert, which is why user_id is the primary key
 --    rather than a uuid with multiple rows per user).
 -- -----------------------------------------------------------------------------
